@@ -29,13 +29,13 @@ Through this guide you will learn how to install and use it in your processes.
 
 First, a quick overview of this guide:
 
-- [Instance configuration](metadatasync) you will learn how to setup the destination instance
-- [Mapping](mapping) is a great feature that allows you to synchronize data between instances with different metadata.
-- The [synching chapter](synch) is a comprehensive guide to learn how to create synchronization processes for aggregated data, events and metadata.
-- Finally the [rules section](rules) explains how to save and schedule synchronizations.
-- History is about keeping track of the synching operations you have made.
+- [Instance Configuration](Instance-configuration---Basics) you will learn how to setup the destination instance
+- [Mapping](Instance-configuration---Mapping-DHIS2-instances) is a great feature that allows you to synchronize data between instances with different metadata.
+- The synching chapter is a comprehensive guide to learn how to create synchronization processes for aggregated data, events and metadata.
+- Finally the [rules section](Synchronization-Rules) explains how to save and schedule synchronizations.
+- [History](History) is about keeping track of the synching operations you have made.
 
-    The typical setup and use workflow with metadatasync involves these steps, and requieres different roles: Sysadmin, DHIS admin, MDSync configurator and MDSync *run-only user*
+    The typical setup and use workflow with Metadata Sync involves these steps, and requieres different roles: Sysadmin, DHIS admin, MDSync configurator and MDSync *run-only user*
 
   
 <img src="Intro/workflow.png" width="auto" height="480">
