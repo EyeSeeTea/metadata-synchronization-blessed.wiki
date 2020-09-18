@@ -2,7 +2,7 @@
 * [Home](home)
 * [Scenarios and Use Cases](Scenarios-and-use-cases)
 * [Installation](Installation)
-* [Instance-configuration: Basics](Instance-configuration---Basics)
+* [Instance configuration: Basics](Instance-configuration---Basics)
 * * [ Mapping DHIS2 instances](Instance-configuration---Mapping-DHIS2-instances)
 * [Manual Sync Metadata](Manual-Sync---Metadata)
 * [Manual Sync Data](Manual-Sync---Data) 
