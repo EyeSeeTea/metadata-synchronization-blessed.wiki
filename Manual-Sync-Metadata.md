@@ -100,7 +100,7 @@ You can choose between:
 
 - **Synchronize now** to actually run the synchronization
 - **Download a JSON**. This is file that contains all the metadata involved in this synchronization. If you Synchronize now, it sends that information to the destination instance. If you download the JSON you can [Import](https://docs.dhis2.org/2.34/en/user/html/import_export.html) it manually in the destination instance at any point later in time.
-- **Save as a sync** **rule**: to save your selection and be able to execute the same synchronization any time in the future again. Rules can be scheduled to be executed at regular time intervals. For instance, a sync rule could help to maintain OU tree permanently synchronized between two instances, so that changes made to one are propagated to the other one. Read more about rules here  [] TODO LINK
+- **Save as a sync** **rule**: to save your selection and be able to execute the same synchronization any time in the future again. Rules can be scheduled to be executed at regular time intervals. For instance, a sync rule could help to maintain OU tree permanently synchronized between two instances, so that changes made to one are propagated to the other one. [Read more about rules here](Synchronization-Rules)
 
 # Synchronization Results
 
