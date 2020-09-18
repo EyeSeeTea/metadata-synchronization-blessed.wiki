@@ -1,4 +1,13 @@
 # Manual Sync / Data / Events Synchronization
+- [Select events](#select-events)
+- [Guided process](#guided-process)
+    + [1 Organisation units](#1-organisation-units)
+    + [2 Period](#2-period)
+    + [3 Events](#3-events)
+    + [4 Aggregation](#4-aggregation)
+    + [5 Instance Selection](#5-instance-selection)
+    + [6 Summary](#6-summary)
+- [Synchronization Results](#synchronization-results)
 
 **→ MetaData Sync /  Events Synchronization / Manual Sync**
 
@@ -29,8 +38,13 @@ This first step allows you to filter the events based on the OU where they were 
 
 ![Manual%20Sync%20Data%20Events%20Synchronization/Untitled%201.png](Manual%20Sync%20Data%20Events%20Synchronization/Untitled%201.png)
 
-When selecting an organisation unit (OU) in the tree: notice that selecting a parent OU doesn't mean that you are selecting all its children. 
-This behaviour is different when you choose to aggregate data on step 4.[link]
+***
+<img align="left" width="32" height="32" src="icons/warning.png">
+
+*When selecting an organisation unit (OU) in the tree: notice that selecting a parent OU doesn't mean that you are selecting all its children. 
+This behaviour is different when you choose to aggregate data on [step 4](#4-aggregation)*
+
+***
 
 On the right side there are some selectors to help you with mass selection. Highlight a branch of the tree clicking over a OU name ( not over the checkbox). The branch gets a grey background color. The following operations select certains OU within this branch. 
 
@@ -74,7 +88,7 @@ A program indicator is basically a formula calculated using data in the source i
 
 Check mapping section if you need to learn how to make a mapping.
 
-[instance configuration / Mapping DHIS2 instances' metadata](instance%20configuration%20Mapping%20DHIS2%20instances'%20me%20436406b980574b4c88afad4340946546.md)
+[instance configuration / Mapping DHIS2 instances' metadata](Mapping DHIS2 instances)
 
 Program Indicators can be aggregated in time and space. With the "Aggregtion type" selector at  this step you can define the temporal aggregation to be applied before sending the data to the destination instance. The spatial aggregation means that data coming from OU below the selected OU will be aggregated together with the parent OU.
 
@@ -117,4 +131,9 @@ When the process is finished, the "Syncronization results report"  provides a su
 
 An error example
 
-The reports from all the synchronization attempts are saved at the [history section](https://www.notion.so/History-ea4cbeae7b1d487aa4309d49877d4f47)
+***
+<img align="left" width="32" height="32" src="icons/link.png">
+
+The reports from all the synchronization attempts are saved at the [history section](History)
+
+***
