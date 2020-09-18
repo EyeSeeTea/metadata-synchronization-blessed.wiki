@@ -1,3 +1,4 @@
+![mdsynclogo](mdsynclogo.png)
 * [Home](home)
 * [Scenarios and Use Cases](Scenarios-and-use-cases)
 * [Installation](Installation)
@@ -9,3 +10,4 @@
 * * [Aggregated Data Synchronization](Manual-Sync---Data---Aggregated-data) 
 * [Synchronization Rules](Synchronization-Rules)
 * [History](History)
+
