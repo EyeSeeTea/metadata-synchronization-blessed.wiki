@@ -52,6 +52,7 @@ For each item these are the options:
 
 ***
 <img align="left" width="32" height="32" src="icons/pointing.png">
+
 *Remember that we are defining the mapping for a single destination instance.*
 
 ***
@@ -124,7 +125,10 @@ When configuring a [synchronization operation](syncs) you can choose which data 
 
 It sets back the mapping to the default state: *not mapped*. 
 
-Take into consideration that If there is no mapping, the synchronization will assume that the same metadata exists at the destination instance. If that is not the case, the process will throw an error, with a detailed log explaining what is the inconsistent metadata.
+***
+<img align="left" width="32" height="32" src="icons/warning.png">
+*Take into consideration that If there is no mapping, the synchronization will assume that the same metadata exists at the destination instance. If that is not the case, the process will throw an error, with a detailed log explaining what is the inconsistent metadata*
+***
 
 ## Related metadata mapping
 
@@ -142,7 +146,12 @@ A new window appears with the related metadata objects: Map them with the same t
 2. Click on the set mapping icon
 3. Select destination object
 
-After creating the mapping, it is possible to configure the same mapping as a global mapping by selecting the right-click-menu option  "make this mapping global"
+***
+<img align="left" width="32" height="32" src="icons/pointing.png">
+
+*After creating the mapping, it is possible to configure the same mapping as a global mapping by selecting the right-click-menu option  "make this mapping global"*
+
+***
 
 ![instance%20configuration%20Mapping%20DHIS2%20instances/Untitled%206.png](instance%20configuration%20Mapping%20DHIS2%20instances/Untitled%206.png)
 
