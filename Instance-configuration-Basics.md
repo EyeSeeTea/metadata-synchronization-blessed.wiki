@@ -34,7 +34,7 @@ Repeat the process for each instance that you need to sync.
 ***
 <img align="left" width="32" height="32" src="icons/link.png">
 
-There is another button: "metadata mapping". [Learn how to map the metadata of the source instance against the destinations instance](Instance-configuration---Mapping-DHIS2-instances)
+There is another button: "metadata mapping". [Learn how to map the metadata of the source instance against the destinations instance](Mapping-DHIS2-instances)
 ***
 
 # CORS
