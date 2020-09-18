@@ -1,4 +1,3 @@
-# Scenarios and use cases
 
 ## Scenarios / use cases
 
