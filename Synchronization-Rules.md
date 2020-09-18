@@ -27,7 +27,7 @@ A rule can be created in two different ways:
 - By clicking on the ADD RULE button within the screen with list of rules
 - When you are creating a *Manual Sync*, at the last step of the process there is option to save it as a rule
 
-To create a rule you need to follow the same process as for executing a one time synchronization [LINK TO MANUAL SYNC CHAPTER] plus two extra steps: assigning a name to the rule and scheduling.
+To create a rule you need to follow the same process as for executing a [one time synchronization](Manual-Sync-Data) plus two extra steps: assigning a name to the rule and scheduling.
 
 in this section we focus on the additional steps.
 
