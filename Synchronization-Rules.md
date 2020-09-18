@@ -85,7 +85,7 @@ Most of them are obvious, only sharing settings requires further explanation.
 - Edit: Allows you to modify the rule.
 - Delete: Permanently remove the rule.
 - Execute: Run the rule once.
-- Download JSON: The JSON file with the data/metadata in that rule, [as described here](MManual-Sync-Metadata#3-summary)
+- Download JSON: The JSON file with the data/metadata in that rule, [as described here](Manual-Sync-Metadata#3-summary)
 - Replicate: Creates a copy of the rule.
 - Toggle scheduling: Turns on and off the scheduling. When a rule has a schedule you can disable it with this option.
 - Sharing settings: Configure the permissions for the rule. Read more in the following section.
