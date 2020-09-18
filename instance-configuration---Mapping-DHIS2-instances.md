@@ -1,4 +1,13 @@
 # instance configuration / Mapping DHIS2 instances' metadata
+- [Why mapping?](#why-mapping-)
+- [How to map](#how-to-map)
+  * [Set Mapping (Manual mapping)](#set-mapping--manual-mapping-)
+  * [Mapping Organisational Units](#mapping-organisational-units)
+  * [Auto-map element](#auto-map-element)
+  * [Exclude mapping](#exclude-mapping)
+  * [Reset mapping to default values](#reset-mapping-to-default-values)
+  * [Related metadata mapping](#related-metadata-mapping)
+  * [Validate mapping](#validate-mapping)
 
 # Why mapping?
 
@@ -27,7 +36,11 @@ Mapping is done between the source instance and each destination instance. Hence
 
 ![instance%20configuration%20Mapping%20DHIS2%20instances/eng.png](instance%20configuration%20Mapping%20DHIS2%20instances/eng.png)
 
- *Mapping* can be manual o *auto-mapping*. Check following sections to learn how to create mappings.
+***
+<img align="left" width="32" height="32" src="icons/ok.png">
+
+ *Mapping* can be manual o *auto-mapping*. Continue reading this article to learn how to create mappings.
+***
 
 Inside each of the mapping sections, we have the list with all the metadata objects available for mapping.
 
@@ -37,7 +50,12 @@ For each item these are the options:
 
 ![instance%20configuration%20Mapping%20DHIS2%20instances/Untitled%201.png](instance%20configuration%20Mapping%20DHIS2%20instances/Untitled%201.png)
 
-Remember that we are defining the mapping for a single destination instance.
+***
+<img align="left" width="32" height="32" src="icons/pointing.png">
+*Remember that we are defining the mapping for a single destination instance.*
+
+***
+
 
 ## Set Mapping (Manual mapping)
 
@@ -67,8 +85,11 @@ You just need to indicate an additional mapping because the related metadata nee
 
 ![instance%20configuration%20Mapping%20DHIS2%20instances/fix_mapping_optionset2.gif](instance%20configuration%20Mapping%20DHIS2%20instances/fix_mapping_optionset2.gif)
 
-If the option set or category option combo that you are mapping applies to more than one data element, it is recommended to map it from the Global window. All maps done in global will be applied to all metadata elements across the instances.
+***
+<img align="left" width="32" height="32" src="icons/pointing.png">
 
+*If the option set or category option combo that you are mapping applies to more than one data element, it is recommended to map it from the Global window. All maps done in global will be applied to all metadata elements across the instances.*
+***
 ## Mapping Organisational Units
 
 A slightly special case of mapping is the *Organizational Unit mapping* (OU mapping).  If there are differences between the Organisational Units in the instances, with OU mapping we can define a mapping between one source OU and one destination OU.
