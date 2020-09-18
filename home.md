@@ -32,7 +32,8 @@ First, a quick overview of this guide:
 
     The typical setup and use workflow with metadatasync involves these steps, and requieres different roles: Sysadmin, DHIS admin, MDSync configurator and MDSync *run-only user*
 
-    ![Intro/workflow.png](Intro/workflow.png)
+  
+<img src="Intro/workflow.png" width="auto" height="480">
 
 With this diagram in mind now this main panel will make sense for you
 
