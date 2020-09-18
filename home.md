@@ -1,3 +1,7 @@
+- [Overview](#overview)
+  * [Credits](#credits)
+  * [Contributions](#contributions)
+- [DHIS2 Requirements](#dhis2-requirements)
 
 ## Overview
 
