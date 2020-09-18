@@ -1,3 +1,5 @@
+# Intro
+
 ## Overview
 
 Welcome to the *MetaData Synchronization* (MDSync) user manual
@@ -8,15 +10,13 @@ MetaData Sync is a DHIS2 application that has been conceived and designed to sim
 
 This tool will save you a lot of time and effort syncing data and metadata between diverse DHIS2 instances. 
 
-![https://s3-us-west-2.amazonaws.com/secure.notion-static.com/0670f832-f6db-483f-81cb-799fc49cb5da/eng.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/0670f832-f6db-483f-81cb-799fc49cb5da/eng.png)
+![Intro/eng.png](Intro/eng.png)
 
 *MD Sync* can synchronize:
 
 - Metadata
 - Events
 - Aggregated data
-
-~~Currently  *MetaData Sync*  is a **"push-only" tool**, this means that the instance that you configure will send data to remote instance, not retrieving data.~~ 
 
 An instance running MD Sync can send data towards other instances (push) or retrieve data from other instances (pull). In this document we assume that we are configuring a the local instance to push data toward other instances. 
 
@@ -32,11 +32,11 @@ First, a quick overview of this guide:
 
     The typical setup and use workflow with metadatasync involves these steps, and requieres different roles: Sysadmin, DHIS admin, MDSync configurator and MDSync *run-only user*
 
-    ![https://s3-us-west-2.amazonaws.com/secure.notion-static.com/4cf3aa98-6503-4e5c-b3b2-33221af26c7e/workflow.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/4cf3aa98-6503-4e5c-b3b2-33221af26c7e/workflow.png)
+    ![Intro/workflow.png](Intro/workflow.png)
 
-With this information hopefully this main panel makes sense for you
+With this diagram in mind now this main panel will make sense for you
 
-![https://s3-us-west-2.amazonaws.com/secure.notion-static.com/3ec8cb82-5e00-43f9-ad10-37c1e4eaf680/metaData_Sync_panel.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/3ec8cb82-5e00-43f9-ad10-37c1e4eaf680/metaData_Sync_panel.png)
+![Intro/Untitled.png](Intro/Untitled.png)
 
 ### Credits
 
