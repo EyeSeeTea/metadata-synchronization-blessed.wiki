@@ -112,4 +112,8 @@ When the process is finished, the "Syncronization results report"  provides a su
 
 ![Manual%20Sync%20Data%20Aggregated%20data/Untitled%204.png](Manual%20Sync%20Data%20Aggregated%20data/Untitled%204.png)
 
-The reports from all the synchronization attempts are saved at the [history section](history)
+***
+<img align="left" width="32" height="32" src="icons/link.png">
+
+*The reports from all the synchronization attempts are saved at the [history section](history)*
+***
