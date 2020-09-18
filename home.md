@@ -28,8 +28,8 @@ Through this guide you will learn how to install and use it in your processes.
 
 First, a quick overview of this guide:
 
-- [Instance Configuration](Instance-configuration---Basics) you will learn how to setup the destination instance
-- [Mapping](Instance-configuration---Mapping-DHIS2-instances) is a great feature that allows you to synchronize data between instances with different metadata.
+- [Instance Configuration](Instance-configuration-Basics) you will learn how to setup the destination instance
+- [Mapping](Mapping-DHIS2-instances) is a great feature that allows you to synchronize data between instances with different metadata.
 - The synching chapter is a comprehensive guide to learn how to create synchronization processes for aggregated data, events and metadata.
 - Finally the [rules section](Synchronization-Rules) explains how to save and schedule synchronizations.
 - [History](History) is about keeping track of the synching operations you have made.
