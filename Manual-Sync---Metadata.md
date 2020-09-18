@@ -109,4 +109,4 @@ When the process is finished, the "Synchronization results report"  provides a s
 - Summary: How many metadata objects were synchronized (deleted, updated, deleted, created) or ignored
 - JSON Response: The raw response from the remote instance.
 
-![Manual%20Sync%20Metadata%20b8b2b832b8ea45f4bd6b3f11a8add113/Untitled%202.png](Manual%20Sync%20Metadata%20b8b2b832b8ea45f4bd6b3f11a8add113/Untitled%202.png)
+![Manual%20Sync%20Metadata/Untitled%202.png](Manual%20Sync%20Metadata3/Untitled%202.png)
