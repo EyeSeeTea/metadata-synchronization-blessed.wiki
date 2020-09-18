@@ -1,4 +1,11 @@
 # Manual Sync / Metadata
+- [Intro](#intro)
+- [Select metadata](#select-metadata)
+- [Guided process](#guided-process)
+    + [1 Include Exclude Selection](#1-include-exclude-selection)
+    + [2.  Instance Selection](#2--instance-selection)
+    + [3. Summary](#3-summary)
+- [Synchronization Results](#synchronization-results)
 
 ## Intro
 
@@ -41,9 +48,11 @@ The process involves:
 Metadata Synchronization main panel
 
 Within this panel you can browse through all the data objects that you have in your instance. As the list is long you can move through the different pages and select exactly what you want to sync. 
+***
+<img align="left" width="32" height="32" src="icons/pointing.png">
 
-You can select elements in different pages at the same time, and note that when you have elements from other page you will see this message above the selection.
-
+You can select elements in different pages at the same time, and note that when you have elements from other page you will see this message above the selection
+***
 ![Manual%20Sync%20Metadata/2_multiple_pages_selection_copy.png](Manual%20Sync%20Metadata/2_multiple_pages_selection_copy.png)
 
 You can select elements in different pages at the same time, and note that when you have elements from other page you will see this message above the selection.
@@ -59,9 +68,12 @@ When the selection is ready, click on the sync button (bottom right corner) and 
 The Metadata sometimes has dependences (for instance one data element can be associated to an option set option set) If you deselect "use default configuration" you can browse through the dependency tree and select dependencies manually. If you choose the default configuration MD Sync will include all dependencies by default.
 
 ![Manual%20Sync%20Metadata/defaultconfig.gif](Manual%20Sync%20Metadata/defaultconfig.gif)
+***
+<img align="left" width="32" height="32" src="icons/warning.png">
 
 Note that the dependencies on the right pane will be included in the metadata to be sent and those on the left pane will be excluded.
 
+***
 ![Manual%20Sync%20Metadata/sync_menu_1.2.png](Manual%20Sync%20Metadata/sync_menu_1.2.png)
 
 ### 2.  Instance Selection
