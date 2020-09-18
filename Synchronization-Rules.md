@@ -1,5 +1,13 @@
 # Synchronization Rules
 
+  * [Create a rule](#create-a-rule)
+    + [Name and description](#name-and-description)
+    + [Scheduling](#scheduling)
+  * [Rules options](#rules-options)
+    + [Sharing settings](#sharing-settings)
+  * [*MD Sync* and the DHIS2 user roles](#-md-sync--and-the-dhis2-user-roles)
+  * [Extra: Setup the system to schedule mdsync rules](#extra--setup-the-system-to-schedule-mdsync-rules)
+
 A rule is a synchronization operation stored to be used more than once. They can be executed manually or scheduled to be executed at regular time intervals. They are helpful when data needs to be transferred from the source to the destination instance at regular time intervals or when we need to keep certain types of metadata (e.g. OU) constantly synchronized across instances.
 
 You can create a rule for each kind of synchronization:
@@ -32,17 +40,27 @@ The first step for creating a rule is adding its name and description. Feel free
 ### Scheduling
 
 In this option you configure the periodicity at which the rule will be executed. To define that periodicity we use a syntax that you might know from unix administration: **"Cron" syntax.** A Cron expression is a string comprising six fields separated by white space that represents a routine.
-
+<details>
+<summary>
 - Read the details about cron expressions here
+</summary>
 
     S M H  DM MO DW
+
     S= Second (0 - 59)
+
     M = Minute (0 - 59)
+
     H = Hour (0 - 23)
+
     DM = Day of the month (1 - 31)
+
     MO = Month (1 - 12)
+
     DW = Day of the week (1 - 7) (Monday to Sunday)
+
     An **asterisk (*)** matches all possibilities. For instance, if we want to run a rule every day we would use asterisks for day of the month, day of the week, and month of the year to match all values.
+
     A **wildcard (?)** means no specific value and only works for day of the month or day of the week. For example, if you want to execute a rule on a particular day (10th) but you don't care about what day of the week that is, you would use ? in the day of the week field.
 
     To make your life easier with cron expressions, each time you edit the rule we translate it into "human readable language" For instance if you type:
@@ -51,6 +69,7 @@ In this option you configure the periodicity at which the rule will be executed.
     We also display that it means a synchronisation that runs:
 
     *At 12:10:01 AM, on day 1 of the month*
+</details>
 
 You can create your custom *cron* expression or use one of the predefined templates for daily, monthly yearly scheduling...
 
@@ -66,7 +85,7 @@ Most of them are obvious, only sharing settings requires further explanation.
 - Edit: Allows you to modify the rule.
 - Delete: Permanently remove the rule.
 - Execute: Run the rule once.
-- Download JSON: The JSON file with the data/metadata in that rule, [as described here](https://www.notion.so/Manual-Sync-Metadata-b8b2b832b8ea45f4bd6b3f11a8add113#078fa576b119445090da7d1986e6b340)
+- Download JSON: The JSON file with the data/metadata in that rule, [as described here](MManual-Sync-Metadata#3-summary)
 - Replicate: Creates a copy of the rule.
 - Toggle scheduling: Turns on and off the scheduling. When a rule has a schedule you can disable it with this option.
 - Sharing settings: Configure the permissions for the rule. Read more in the following section.
