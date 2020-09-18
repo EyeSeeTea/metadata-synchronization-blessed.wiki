@@ -8,11 +8,19 @@ Synchronization for datasets is similar to the events syncronization.
 
 MD Sync will show a screen with a list of metadata objects. To ease search, you can filter these objects by name, by type of metadata and by date of last update.
 
-Don't you find what you are looking for? There might be several pages within this screen. Check the pagination below the search results.
+***
+<img align="left" width="32" height="32" src="icons/warning.png">
+
+*Don't you find what you are looking for? There might be several pages within this screen. Check the pagination below the search results.*
+***
 
 ![Manual%20Sync%20Data%20Aggregated%20data/dataset_sync_main.png](Manual%20Sync%20Data%20Aggregated%20data/dataset_sync_main.png)
 
-Observe that you don't need to sync a whole dataset, within this window you can unfold the dataset and select/deselect the elements within the dataset. This is useful for data anonymization or simply to send only the meaningful information to the destination instance.
+***
+<img align="left" width="32" height="32" src="icons/pointing.png">
+
+*Observe that you don't need to sync a whole dataset, within this window you can unfold the dataset and select/deselect the elements within the dataset. This is useful for data anonymization or simply to send only the meaningful information to the destination instance.*
+***
 
 After selecting the elements that you want to sync,  start the process,  clicking on the sync button ( bottom right corner) The synchronization modal window will appear to guide in 6 steps. Let's explore the process:
 
@@ -33,8 +41,12 @@ This first step allows you to filter the aggregated data based on the OU where t
 
 ![Manual%20Sync%20Data%20Aggregated%20data/dataset_sync_OU.png](Manual%20Sync%20Data%20Aggregated%20data/dataset_sync_OU.png)
 
+***
+<img align="left" width="32" height="32" src="icons/warning.png">
+
 When selecting an organisation unit (OU) in the tree: observe that selecting a parent OU doesn't mean that you are selecting all its children. 
-This behaviour is different when you choose to aggregate data on step 4.[link]
+This behaviour is different when you choose to aggregate data on.[step 4]((#4-aggregation)
+***
 
 ### 2 Period
 
@@ -83,7 +95,7 @@ In this step you select the destination instance where the aggregated data will 
 This step shows you the list of actions involved in the sync. As in other kinds of synchronization you can choose between:
 
 - Synchronize now
-- Save as a rule. Link to the rules
+- [Save as a rule].(Synchronization-Rules)
 - Or download the JSON containing the file
 
 # Synchronization Results
@@ -100,4 +112,4 @@ When the process is finished, the "Syncronization results report"  provides a su
 
 ![Manual%20Sync%20Data%20Aggregated%20data/Untitled%204.png](Manual%20Sync%20Data%20Aggregated%20data/Untitled%204.png)
 
-The reports from all the synchronization attempts are saved at the [history section](https://www.notion.so/History-ea4cbeae7b1d487aa4309d49877d4f47)
+The reports from all the synchronization attempts are saved at the [history section](history)
