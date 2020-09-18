@@ -1,3 +1,6 @@
+- [Configure a destination instance](#configure-a-destination-instance)
+- [CORS](#cors)
+
 # Configure a destination instance
 
 Before starting any syncrhonization we need to add the remote instances. To configure new instances, click on "Destination instance settings" in MD Sync's main panel.
