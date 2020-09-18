@@ -84,11 +84,11 @@ In this case the aggregation basically modifies the OU selection on step 1. When
 
 **Program Indicators**
 
-A program indicator is basically a formula calculated using data in the source instance, synchronizing a program indicator with this method means synchronizing only the result of this calculation. To be able to send this result you first need to map each *program indicator* you want to sync **to a *data element* at the destination instance where the result will be stored. 
+A program indicator is basically a formula calculated using data in the source instance, synchronizing a program indicator with this method means synchronizing only the result of this calculation. To be able to send this result you first need to map each *program indicator* you want to sync to a *data element* at the destination instance where the result will be stored. 
 
 Check mapping section if you need to learn how to make a mapping.
 
-[instance configuration / Mapping DHIS2 instances' metadata](Mapping DHIS2 instances)
+[instance configuration - Mapping DHIS2 instances' metadata](Mapping-DHIS2-instances)
 
 Program Indicators can be aggregated in time and space. With the "Aggregtion type" selector at  this step you can define the temporal aggregation to be applied before sending the data to the destination instance. The spatial aggregation means that data coming from OU below the selected OU will be aggregated together with the parent OU.
 
