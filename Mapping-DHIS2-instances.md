@@ -119,7 +119,7 @@ In the following clip, the auto-mapping easily manages to find a destination dat
 
 ## Exclude mapping
 
-When configuring a [synchronization operation](syncs) you can choose which data elements are you going to sync and which ones you do not want to sync. But now imagine that there is a data element that you **never** want to sync with a destination instance, for example person's first name or IDs. In this case you don't need to exclude that element manually from every synchronization, you can exclude it from all synchronizations from the mapping page. When you exclude a data element for a particular destination instance, that element will always be ignored during the sync process.
+When configuring a [synchronization operation](Manual-Sync-Data) you can choose which data elements are you going to sync and which ones you do not want to sync. But now imagine that there is a data element that you **never** want to sync with a destination instance, for example person's first name or IDs. In this case you don't need to exclude that element manually from every synchronization, you can exclude it from all synchronizations from the mapping page. When you exclude a data element for a particular destination instance, that element will always be ignored during the sync process.
 
 ## Reset mapping to default values
 
