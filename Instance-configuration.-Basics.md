@@ -1,5 +1,3 @@
-# Instance configuration / Basics
-
 # Configure a destination instance
 
 Before starting any syncrhonization we need to add the remote instances. To configure new instances, click on "Destination instance settings" in MD Sync's main panel.
@@ -22,12 +20,19 @@ A modal screen appears where you can enter the new server data.
 ![Instance%20configuration%20Basics/remote_instance_configuration.png](Instance%20configuration%20Basics/remote_instance_configuration.png)
 
 Please test the connection before saving the instance configuration details
+***
+<img align="left" width="32" height="32" src="icons/ok.png">
 
-MD Sync needs to be installed only in the source instance. It does not need to be installed in the destination instance. 
+*MD Sync needs to be installed only in the source instance. It does not need to be installed in the destination instance.*
+***
 
 Repeat the process for each instance that you need to sync.
 
-There is another button:  "metadata mapping". Learn how to map the metadata of the source instance against the destinations instance [link]
+***
+<img align="left" width="32" height="32" src="icons/link.png">
+
+There is another button: "metadata mapping". [Learn how to map the metadata of the source instance against the destinations instance](Instance-configuration---Mapping-DHIS2-instances)
+***
 
 # CORS
 
