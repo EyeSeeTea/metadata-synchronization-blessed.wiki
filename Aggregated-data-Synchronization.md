@@ -54,7 +54,7 @@ This first step allows you to filter the aggregated data based on the OU where t
 <img align="left" width="32" height="32" src="icons/warning.png">
 
 When selecting an organisation unit (OU) in the tree: observe that selecting a parent OU doesn't mean that you are selecting all its children. 
-This behaviour is different when you choose to aggregate data on.[step 4]((#4-aggregation)
+This behaviour is different when you choose to aggregate data on.[step 4](#4-aggregation)
 ***
 
 ### 2 Period
@@ -104,7 +104,7 @@ In this step you select the destination instance where the aggregated data will 
 This step shows you the list of actions involved in the sync. As in other kinds of synchronization you can choose between:
 
 - Synchronize now
-- [Save as a rule].(Synchronization-Rules)
+- [Save as a rule](Synchronization-Rules)
 - Or download the JSON containing the file
 
 # Synchronization Results
