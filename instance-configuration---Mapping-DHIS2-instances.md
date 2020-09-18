@@ -119,7 +119,7 @@ In the following clip, the auto-mapping easily manages to find a destination dat
 
 ## Exclude mapping
 
-When configuring a [synchronization operation](syncs) you can choose which data elements are you going to sync and which ones you do not want to sync. But now imagine that there is a data element that you **never** want to sync with a destination instance, for example person's first name or IDs. In this case you don't need to exclude that element manually from every synchronization, you can exclude it from all synchronizations from the mapping page. **When you exclude a data element for a particular destination instance, that element will always be ignored during the sync process.
+When configuring a [synchronization operation](syncs) you can choose which data elements are you going to sync and which ones you do not want to sync. But now imagine that there is a data element that you **never** want to sync with a destination instance, for example person's first name or IDs. In this case you don't need to exclude that element manually from every synchronization, you can exclude it from all synchronizations from the mapping page. When you exclude a data element for a particular destination instance, that element will always be ignored during the sync process.
 
 ## Reset mapping to default values
 
@@ -127,7 +127,10 @@ It sets back the mapping to the default state: *not mapped*.
 
 ***
 <img align="left" width="32" height="32" src="icons/warning.png">
-*Take into consideration that If there is no mapping, the synchronization will assume that the same metadata exists at the destination instance. If that is not the case, the process will throw an error, with a detailed log explaining what is the inconsistent metadata*
+
+*Take into consideration that If there is no mapping, the synchronization will assume that the same metadata exists at the destination instance*. 
+*If that is not the case, the process will throw an error, with a detailed log explaining what is the inconsistent metadata*
+
 ***
 
 ## Related metadata mapping
