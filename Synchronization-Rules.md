@@ -65,9 +65,8 @@ Read the details about Cron expressions here
 
     To make your life easier with cron expressions, each time you edit the rule we translate it into "human readable language" For instance if you type:
 
-    **1 10 0 1 * *** 
+    1 10 0 1 * * 
     We also display that it means a synchronisation that runs:
-
     At 12:10:01 AM, on day 1 of the month
 </details>
 
