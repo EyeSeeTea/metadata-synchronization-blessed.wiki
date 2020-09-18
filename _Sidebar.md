@@ -8,4 +8,4 @@
 * * [Events Synchronization](Manual-Sync---Data---Events-Synchronization) 
 * * [Aggregated Data Synchronization](Manual-Sync---Data---Aggregated-data) 
 * [Synchronization Rules](Synchronization-Rules)
-* [History] (History)
+* [History](History)
