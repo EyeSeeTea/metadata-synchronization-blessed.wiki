@@ -1,4 +1,13 @@
 # Manual Sync / Data / Aggregated data
+* [Select Aggregated dataset](#select-aggregated-dataset)
+- [Guided process](#guided-process)
+    + [1 Organisation units](#1-organisation-units)
+    + [2 Period](#2-period)
+    + [3 Category options](#3-category-options)
+    + [4 Aggregation](#4-aggregation)
+    + [5 Instance Selection](#5-instance-selection)
+    + [6 Summary](#6-summary)
+- [Synchronization Results](#synchronization-results)
 
 **→ MetaData Synchronization /  Aggregated data sync / Manual Sync**
 
