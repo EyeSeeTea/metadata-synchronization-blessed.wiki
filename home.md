@@ -19,7 +19,7 @@ This tool will save you a lot of time and effort syncing data and metadata betwe
 - Aggregated data
 
 ***
-<img align="left" width="64" height="64" src="icons/warning.png">
+<img align="left" width="32" height="32" src="icons/warning.png">
 
 *An instance running MD Sync can send data towards other instances (push) or retrieve data from other instances (pull). In this document we assume that we are configuring a the local instance to push data toward other instances*
 
