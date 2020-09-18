@@ -7,7 +7,7 @@ Within this section we explain the manual synchronization interface but, if you 
 ***
 <img align="left" width="32" height="32" src="icons/warning.png">
 
-if the metadata in the source and destination instance is different then you need to map their metadata before attempting any data synchronization operation Read more about mapping process here
+if the metadata in the source and destination instance is different then you need to map their metadata before attempting any data synchronization operation [Read more about the mapping process here](Mapping-DHIS2-instances)
 
 ***
 
