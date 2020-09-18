@@ -8,17 +8,17 @@ In that GitHub repository you will find all the releases of MD Sync, make sure y
 
 Once you have the zip file on you computer, please visit the "App Management" app on your DHIS2 instance and upload the file you just downloaded.
 
-![Installation%208f929ed39825425688b457d21fff8f54/Untitled.png](Installation%208f929ed39825425688b457d21fff8f54/Untitled.png)
+![Installation/Untitled.png](Installation/Untitled.png)
 
 Once the upload finishes you will be able to access MD Sync app from your applications menu that you can find in the search bar.
 
-![Installation%208f929ed39825425688b457d21fff8f54/Untitled%201.png](Installation%208f929ed39825425688b457d21fff8f54/Untitled%201.png)
+![Installation/Untitled%201.png](Installation/Untitled%201.png)
 
 # Installing updates
 
 To install an update of the application, please visit the "App Management" app on your DHIS2 instance and upload the updated file from the releases page on GitHub.
 
-![Installation%208f929ed39825425688b457d21fff8f54/Untitled%202.png](Installation%208f929ed39825425688b457d21fff8f54/Untitled%202.png)
+![Installation/Untitled%202.png](Installation/Untitled%202.png)
 
 You can check if the application you have installed on your instance is updated by comparing the version number, which is incremental following a major, minor and patch versioning. For example, 2.0.1 is newer than 2.0.0 and 2.1.0 is newer than 2.0.1.
 
@@ -26,12 +26,12 @@ You can check if the application you have installed on your instance is updated 
 
 After updating the application, in some cases it is necessary to upgrade its internal database before being able to use the update. That upgrade procedure is called "migrations" inside the application and will appear before starting the application as a dialog only when these database upgrades are needed.
 
-![Installation%208f929ed39825425688b457d21fff8f54/Untitled%203.png](Installation%208f929ed39825425688b457d21fff8f54/Untitled%203.png)
+![Installation/Untitled%203.png](Installation/Untitled%203.png)
 
 Before the update, a backup of the database will be created as a safeguard. Do not close the web browser while the update is in progress.
 
 The migrations should only last a few minutes, but it depends on the complexity of the task and the amount of data you have created inside MD Sync. Once finished you will be allowed to continue using the application.
 
-![Installation%208f929ed39825425688b457d21fff8f54/Untitled%204.png](Installation%208f929ed39825425688b457d21fff8f54/Untitled%204.png)
+![Installation/Untitled%204.png](Installation/Untitled%204.png)
 
 Since the migration process is quite delicate, we recommend the user that has updated the application to enter the application and make sure there're no pending migrations. This way any other user that visits MD Sync won't be prompted with these pages.
