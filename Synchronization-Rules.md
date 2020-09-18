@@ -42,7 +42,7 @@ The first step for creating a rule is adding its name and description. Feel free
 In this option you configure the periodicity at which the rule will be executed. To define that periodicity we use a syntax that you might know from unix administration: **"Cron" syntax.** A Cron expression is a string comprising six fields separated by white space that represents a routine.
 <details>
 <summary>
-- Read the details about cron expressions here
+Read the details about Cron expressions here
 </summary>
 
     S M H  DM MO DW
@@ -59,16 +59,16 @@ In this option you configure the periodicity at which the rule will be executed.
 
     DW = Day of the week (1 - 7) (Monday to Sunday)
 
-    An **asterisk (*)** matches all possibilities. For instance, if we want to run a rule every day we would use asterisks for day of the month, day of the week, and month of the year to match all values.
+    An asterisk (*) matches all possibilities. For instance, if we want to run a rule every day we would use asterisks for day of the month, day of the week, and month of the year to match all values.
 
-    A **wildcard (?)** means no specific value and only works for day of the month or day of the week. For example, if you want to execute a rule on a particular day (10th) but you don't care about what day of the week that is, you would use ? in the day of the week field.
+    A wildcard (?) means no specific value and only works for day of the month or day of the week. For example, if you want to execute a rule on a particular day (10th) but you don't care about what day of the week that is, you would use ? in the day of the week field.
 
     To make your life easier with cron expressions, each time you edit the rule we translate it into "human readable language" For instance if you type:
 
     **1 10 0 1 * *** 
     We also display that it means a synchronisation that runs:
 
-    *At 12:10:01 AM, on day 1 of the month*
+    At 12:10:01 AM, on day 1 of the month
 </details>
 
 You can create your custom *cron* expression or use one of the predefined templates for daily, monthly yearly scheduling...
