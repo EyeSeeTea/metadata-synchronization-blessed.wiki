@@ -1,4 +1,6 @@
 ![mdsynclogo](mdsynclogo.png)
+
+[See a video presentation of the app](https://drive.google.com/file/d/10Z3bT3DpPrZHgcFGbpDDDog26STVT49U/view?usp=sharing).
 * [Home](home)
 * [Scenarios and Use Cases](Scenarios-and-use-cases)
 * [Installation](Installation)
