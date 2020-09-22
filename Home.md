@@ -5,8 +5,6 @@
 
 ## Overview
 
-[See a video presentation of the app](https://drive.google.com/file/d/10Z3bT3DpPrZHgcFGbpDDDog26STVT49U/view?usp=sharing).
-
 Welcome to the *MetaData Synchronization* (MDSync) user manual
 
 If you work within the DHIS2 ecosystem, you are already aware that each instance of DHIS2 is a self-contained environment, and sharing data and metadata across multiple implementations can be a challenging and laborious process. 
