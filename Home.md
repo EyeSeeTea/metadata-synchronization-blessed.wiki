@@ -11,7 +11,7 @@ If you work within the DHIS2 ecosystem, you are already aware that each instance
 
 MetaData Sync is a DHIS2 application that has been conceived and designed to simplify and automate the process of sending data and metadata from one DHIS2 instance to one or several other DHIS2 implementations, however different they might be. 
 
-This tool will save you a lot of time and effort syncing data and metadata between diverse DHIS2 instances. 
+This tool will save you a lot of time and effort syncing data and metadata between diverse DHIS2 instances. [See a video presentation of the app](https://drive.google.com/file/d/10Z3bT3DpPrZHgcFGbpDDDog26STVT49U/view?usp=sharing).
 
 ![Intro/eng.png](Intro/eng.png)
 
