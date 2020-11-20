@@ -3,7 +3,7 @@
 
 # Configure a destination instance
 
-Before starting any syncrhonization we need to add the remote instances. To configure new instances, click on "Destination instance settings" in MD Sync's main panel.
+Before starting any synchronization we need to add the remote instances. To configure new instances, click on "Destination instance settings" in MD Sync's main panel.
 
 ![Instance%20configuration%20Basics/configuration.png](Instance%20configuration%20Basics/configuration.png)
 
