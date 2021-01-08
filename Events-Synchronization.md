@@ -17,7 +17,7 @@
 
 The first thing to do is choosing the data that you want to sync. The application displays by default the list of programs. You can unfold a program to select individual data elements or sync the complete list of data elements for that program. Select what you need and press the sync button (bottom right corner). 
 
-Once you have selected the type of events that you want to synchronize, MD Sync will take you through a series of steps with multiple options to : 
+Once you have selected the type of events that you want to synchronize, MD Sync will take you through a series of steps with multiple options to: 
 
 1. Select the OU for which events will be synchronized, 
 2. Select the period of events that need to be synchronized 
@@ -28,7 +28,7 @@ Once you have selected the type of events that you want to synchronize, MD Sync 
 
 The synching process is a multistep process that provides you the filtering options to choose the events that you need.  Those events are connected to a place (The organisational unit where that event was recorded into the system) and the date of the event.
 
-Sometimes you might want to synchronize all events for a program, but many other times you will need to filter the events you want, acording to dates or places. Let's go through the whole process
+Sometimes you might want to synchronize all events for a program, but many other times you will need to filter the events you want, according to dates or places. Let's go through the whole process
 
 # Guided process
 
@@ -54,7 +54,7 @@ On the right side there are some selectors to help you with mass selection. High
 ![Manual%20Sync%20Data%20Events%20Synchronization/level_selector.gif](Manual%20Sync%20Data%20Events%20Synchronization/level_selector.gif)
 
 - **Select the organizations belonging to a particular Organisation Unit group**
-In the video example we select the EUR (Europe) branch and then "Central Asia" Organisation Unit Group. As a result The OU matching the two conditions are selected.
+In the video example we select the EUR (Europe) branch and then "Central Asia" Organisation Unit Group. As a result the OU matching the two conditions are selected.
 
 ![Manual%20Sync%20Data%20Events%20Synchronization/organisation_unity_group.gif](Manual%20Sync%20Data%20Events%20Synchronization/organisation_unity_group.gif)
 
@@ -66,19 +66,19 @@ At this step you select events based on the date when they were registered. By c
 
 ![Manual%20Sync%20Data%20Events%20Synchronization/Untitled%202.png](Manual%20Sync%20Data%20Events%20Synchronization/Untitled%202.png)
 
-This screen displays all the events that matches the previous filters. You can choose between "Sync all events"  or  manually select the events that you want to sync. 
+This screen displays all the events that matches the previous filters. You can choose between "Sync all events" or  manually select the events that you want to sync. 
 
-If you need to display different information for each event, click  on the gear icon you to hide/show other columns.
+If you need to display different information for each event, click on the gear icon you to hide/show other columns.
 
 ### 4 Aggregation
 
-Enabling aggregation at this step allows you to aggregate event data elements and program indicators on the fly. This is helpful if you are collecting the same type of information (e.g malaria data) through Data Sets in one geographical area and through Event Programs in another one. 
+Enabling aggregation at this step allows you to aggregate event data elements and program indicators on the fly. This is helpful if you are collecting the same type of information (e.g. malaria data) through Data Sets in one geographical area and through Event Programs in another one. 
 
-Aggregation differs if you are synchronizing  data elements or program Indicators.
+Aggregation differs if you are synchronizing data elements or program Indicators.
 
 **Data Elements**
 
-In this case the aggregation basically modifies the OU selection on step 1. When selecting aggregation, the events from children OU units are assigned to the parent element. In the image, Akrodie is selected. When selecting aggregation the data belonging to the children units in the OU tree ( Akrodie health Center, Kronko CHPS...) is assigned to the parent OU (Akrodie). At the destination instance, the received data elements are the same as in the source except that all events belongs to Akrodie.
+In this case the aggregation basically modifies the OU selection on step 1. When selecting aggregation, the events from children OU units are assigned to the parent element. In the image, Akrodie is selected. When selecting aggregation, the data belonging to the children units in the OU tree (Akrodie health Center, Kronko CHPS...) is assigned to the parent OU (Akrodie). At the destination instance, the received data elements are the same as in the source except that all events belong to Akrodie.
 
 ![Manual%20Sync%20Data%20Events%20Synchronization/Untitled%201.png](Manual%20Sync%20Data%20Events%20Synchronization/Untitled%201.png)
 
@@ -88,9 +88,9 @@ A program indicator is basically a formula calculated using data in the source i
 
 Check [mapping section] (Mapping-DHIS2-instances) if you need to learn how to make a mapping.
 
-Program Indicators can be aggregated in time and space. With the "Aggregtion type" selector at  this step you can define the temporal aggregation to be applied before sending the data to the destination instance. The spatial aggregation means that data coming from OU below the selected OU will be aggregated together with the parent OU.
+Program Indicators can be aggregated in time and space. With the "Aggregation type" selector at this step you can define the temporal aggregation to be applied before sending the data to the destination instance. The spatial aggregation means that data coming from OU below the selected OU will be aggregated together with the parent OU.
 
-It is easier to understand with an example . First, let's select *Monthly aggregation* in this "Aggregation step":
+It is easier to understand with an example. First, let's select *Monthly aggregation* in this "Aggregation step":
 
 ![Manual%20Sync%20Data%20Events%20Synchronization/Untitled%203.png](Manual%20Sync%20Data%20Events%20Synchronization/Untitled%203.png)
 
@@ -119,10 +119,10 @@ This step summarises the list of actions involved in the sync. As in other kinds
 
 # Synchronization Results
 
-When the process is finished, the "Syncronization results report"  provides a summary of the operation with the following information:
+When the process is finished, the "Synchronization results report" provides a summary of the operation with the following information:
 
 - Summary: How many values were synchronized (deleted, updated, deleted, created) or ignored,
-- Data Statistics: The list of the data elements created/updated/deleted... with the amount of data values (Not dissaggregated by category options)
+- Data Statistics: The list of the data elements created/updated/deleted... with the amount of data values (Not disaggregated by category options)
 - JSON Response: The raw response from the remote instance.
 
 ![Manual%20Sync%20Data%20Events%20Synchronization/Untitled%204.png](Manual%20Sync%20Data%20Events%20Synchronization/Untitled%204.png)
