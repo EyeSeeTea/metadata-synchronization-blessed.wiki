@@ -34,4 +34,4 @@ The migrations should only last a few minutes, but it depends on the complexity 
 
 ![Installation/Untitled%204.png](Installation/Untitled%204.png)
 
-Since the migration process is quite delicate, we recommend the user that has updated the application to enter the application and make sure there're no pending migrations. This way any other user that visits MD Sync won't be prompted with these pages.
+Since the migration process is quite delicate, we recommend the user that has updated the application to enter the application and make sure there are no pending migrations. This way any other user that visits MD Sync won't be prompted with these pages.
