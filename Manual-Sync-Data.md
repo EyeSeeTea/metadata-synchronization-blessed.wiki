@@ -1,8 +1,8 @@
 # Manual Sync / Data
 
-Events synchronization will send  data elements from your source instance to your destination instance. 
+Events synchronization will send data elements from your source instance to your destination instance. 
 
-Within this section we explain the manual synchronization interface but, if you create a data syncrhonization [directly as a rule](link to rule), the process **is the same** with a couple additional of steps. 
+Within this section we explain the manual synchronization interface but, if you create a data syncrhonization [directly as a rule](Synchronization-Rules), the process **is the same** with a couple additional of steps. 
 
 ***
 <img align="left" width="32" height="32" src="icons/warning.png">
@@ -18,7 +18,7 @@ A couple of common use cases:
 - one country sending to a region the data they have gathered for a specific program.
 - Synching data between dev and production instances
 
-*MD Sync* let you to sync :
+*MD Sync* let you to sync:
 
 - **Aggregated Data** (Dataset)
 - **Events** (Program) with:
