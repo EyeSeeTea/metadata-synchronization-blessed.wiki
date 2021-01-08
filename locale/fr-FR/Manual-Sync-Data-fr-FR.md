@@ -2,7 +2,7 @@
 
 La synchronisation des événements enverra des éléments de données de votre instance de source vers votre instance de destination. 
 
-Dans cette section, nous expliquons l’interface de synchronisation manuelle, mais si vous créez une synchronisation [directement en tant que règle, ](Synchronization-Rules-fr-FR), le processus est le même avec quelques étapes additionnelles. 
+Dans cette section, nous expliquons l’interface de synchronisation manuelle, mais si vous créez une synchronisation [directement en tant que règle](Synchronization-Rules-fr-FR), le processus est le même avec quelques étapes additionnelles. 
 
 ***
 <img align="left" width="32" height="32" src="icons/warning.png">
