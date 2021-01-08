@@ -1,9 +1,8 @@
 - [Overview](#overview)
-  * [Credits](#credits)
-  * [Contributions](#contributions)
+  * [Creditos](#creditos)
+  * [Contribuciones](#contribuciones)
 - [DHIS2 Requirements](#dhis2-requirements)
 
-Español
 ## Overview
 
 Bienvenido al manual de usuario de *MetaData Synchronization* (MDSync)
@@ -50,7 +49,7 @@ Con este diagrama en mente, ahora este panel principal cobra más sentido.
 
 ![Intro/Untitled.png](Intro/Untitled.png)
 
-### Credits
+### Creditos
 
 Este trabajo ha sido financiado por el [Programa Global de Malaria de la](https://www.who.int/malaria/en/) Organización Mundial de la Salud. Si te gusta, contáctales para agradecerselo ;)
 
