@@ -67,9 +67,9 @@ At this step you select the aggregated data based on its date. You can choose a 
 
 You can choose between syncing *all attribute category options* or go for a manual selection and decide which one.
 
-When doing a manual selection a new panel appears with the subset of category options that are linked to the metadata that you have selected.
+When doing a manual selection, a new panel appears with the subset of category options that are linked to the metadata that you have selected.
 
-Only data with the categories selected on the right side panel will be pushed to the destination instance
+Only data with the categories selected on the right-side panel will be pushed to the destination instance
 
 ![Manual%20Sync%20Data%20Aggregated%20data/Untitled.png](Manual%20Sync%20Data%20Aggregated%20data/Untitled.png)
 
@@ -77,7 +77,7 @@ Only data with the categories selected on the right side panel will be pushed to
 
 Even though we are already syncing aggregated data, at this step we can perform an additional aggregation.
 
-When you enable it, this aggregation will happen in two dimensions: Temporal and spacial at the same time. Within this step you choose the temporal aggregation (because the spatial aggregation is defined by the Organisation Units that you selected in the step 1). For instance let's think about what happens when you select *Monthly aggregation* in this step and you previously selected three OU.
+When you enable it, this aggregation will happen in two dimensions: Temporal and spatial at the same time. Within this step you choose the temporal aggregation (because the spatial aggregation is defined by the Organisation Units that you selected in the step 1). For instance, let's think about what happens when you select *Monthly aggregation* in this step and you previously selected three OU.
 
 ![Manual%20Sync%20Data%20Aggregated%20data/dataset_sync_OU.png](Manual%20Sync%20Data%20Aggregated%20data/dataset_sync_OU.png)
 
@@ -109,10 +109,10 @@ This step shows you the list of actions involved in the sync. As in other kinds 
 
 # Synchronization Results
 
-When the process is finished, the "Syncronization results report"  provides a summary of the result with the following information:
+When the process is finished, the "Synchronization results report" provides a summary of the result with the following information:
 
 - Summary: How many values where synchronized (deleted, updated, deleted, created) or ignored
-- Data Statistics: The list of the data elements created/updated/deleted... with the amount of data values (Not dissaggregated by category options)
+- Data Statistics: The list of the data elements created/updated/deleted... with the amount of data values (Not disaggregated by category options)
 - JSON Response: The raw response from the destination instance.
 
 ![Manual%20Sync%20Data%20Aggregated%20data/Untitled%202.png](Manual%20Sync%20Data%20Aggregated%20data/Untitled%202.png)
