@@ -6,7 +6,7 @@ MD Sync can be installed on any existing DHIS2 instance in version 2.30 and beyo
 
 In that GitHub repository you will find all the releases of MD Sync, make sure you always grab the latest release. To download the zip file for a given version, just click on "metadata-synchronization.zip" under each "Assets" section.
 
-Once you have the zip file on you computer, please visit the "App Management" app on your DHIS2 instance and upload the file you just downloaded.
+Once you have the zip file on your computer, please visit the "App Management" app on your DHIS2 instance and upload the file you just downloaded.
 
 ![Installation/Untitled.png](Installation/Untitled.png)
 
