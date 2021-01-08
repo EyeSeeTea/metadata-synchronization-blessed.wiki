@@ -65,7 +65,7 @@ When the selection is ready, click on the sync button (bottom right corner) and 
 
 ### 1 Include Exclude Selection
 
-The Metadata sometimes has dependences (for instance one data element can be associated to an option set option set) If you deselect "use default configuration" you can browse through the dependency tree and select dependencies manually. If you choose the default configuration MD Sync will include all dependencies by default.
+The Metadata sometimes has dependences (for instance one data element can be associated to an option set) If you deselect "use default configuration" you can browse through the dependency tree and select dependencies manually. If you choose the default configuration MD Sync will include all dependencies by default.
 
 ![Manual%20Sync%20Metadata/defaultconfig.gif](Manual%20Sync%20Metadata/defaultconfig.gif)
 ***
@@ -80,7 +80,7 @@ Note that the dependencies on the right pane will be included in the metadata to
 
 On this step you select the instance/instances to push data to.
 
-(if you haven't configured your instances yet, learn how to do it   [**] LINK** )
+(if you haven't configured your instances yet, [learn how to do it](Instance-configuration-Basics)    )
 
 ![Manual%20Sync%20Metadata/Untitled%201.png](Manual%20Sync%20Metadata/Untitled%201.png)
 
@@ -104,7 +104,7 @@ You can choose between:
 
 # Synchronization Results
 
-When the process is finished, the "Synchronization results report"  provides a summary of the operation with the following information:
+When the process is finished, the "Synchronization results report" provides a summary of the operation with the following information:
 
 - Summary: How many metadata objects were synchronized (deleted, updated, deleted, created) or ignored
 - JSON Response: The raw response from the remote instance.
