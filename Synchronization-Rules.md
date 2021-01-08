@@ -27,7 +27,7 @@ A rule can be created in two different ways:
 - By clicking on the ADD RULE button within the screen with list of rules
 - When you are creating a *Manual Sync*, at the last step of the process there is option to save it as a rule
 
-To create a rule you need to follow the same process as for executing a [one time synchronization](Manual-Sync-Data) plus two extra steps: assigning a name to the rule and scheduling.
+To create a rule, you need to follow the same process as for executing a [one time synchronization](Manual-Sync-Data) plus two extra steps: assigning a name to the rule and scheduling.
 
 in this section we focus on the additional steps.
 
@@ -39,7 +39,7 @@ The first step for creating a rule is adding its name and description. Feel free
 
 ### Scheduling
 
-In this option you configure the periodicity at which the rule will be executed. To define that periodicity we use a syntax that you might know from unix administration: **"Cron" syntax.** A Cron expression is a string comprising six fields separated by white space that represents a routine.
+In this option you configure the periodicity at which the rule will be executed. To define that periodicity, we use a syntax that you might know from UNIX administration: **"Cron" syntax.** A Cron expression is a string comprising six fields separated by white space that represents a routine.
 <details>
 <summary>
 Read the details about Cron expressions here
@@ -59,18 +59,18 @@ Read the details about Cron expressions here
 
     DW = Day of the week (1 - 7) (Monday to Sunday)
 
-    An asterisk (*) matches all possibilities. For instance, if we want to run a rule every day we would use asterisks for day of the month, day of the week, and month of the year to match all values.
+    An asterisk (*) matches all possibilities. For instance, if we want to run a rule every day, we would use asterisks for day of the month, day of the week, and month of the year to match all values.
 
     A wildcard (?) means no specific value and only works for day of the month or day of the week. For example, if you want to execute a rule on a particular day (10th) but you don't care about what day of the week that is, you would use ? in the day of the week field.
 
-    To make your life easier with cron expressions, each time you edit the rule we translate it into "human readable language" For instance if you type:
+    To make your life easier with Cron expressions, each time you edit the rule we translate it into "human readable language" For instance if you type:
 
     1 10 0 1 * * 
     We also display that it means a synchronisation that runs:
     At 12:10:01 AM, on day 1 of the month
 </details>
 
-You can create your custom *cron* expression or use one of the predefined templates for daily, monthly yearly scheduling...
+You can create your custom *Cron* expression or use one of the predefined templates for daily, monthly yearly scheduling...
 
 ## Rules options
 
@@ -86,20 +86,20 @@ Most of them are obvious, only sharing settings requires further explanation.
 - Execute: Run the rule once.
 - Download JSON: The JSON file with the data/metadata in that rule, [as described here](Manual-Sync-Metadata#3-summary)
 - Replicate: Creates a copy of the rule.
-- Toggle scheduling: Turns on and off the scheduling. When a rule has a schedule you can disable it with this option.
+- Toggle scheduling: Turns on and off the scheduling. When a rule has a schedule, you can disable it with this option.
 - Sharing settings: Configure the permissions for the rule. Read more in the following section.
 
 ### Sharing settings
 
-*→ **Syncronization rules**/ **rule/ three points menu / sharing settings***
+*→ **Synchronization rules**/ **rule/ three points menu / sharing settings***
 
 **Special attention should be given to the sharing settings when one instance is shared between different organizations or departments.** Rules are public by default. If you do not configure sharing settings, it might happen that people without access to some kind of metadata can run the rule affecting to that metadata. 
 
 - Example scenario
 
     There is a DHIS2 instance shared by two programs with its own users: malaria and hepatitis. The users with access to malaria metadata don't have access to hepatitis metadata, and vice versa.
-    In this situation a user from the malaria group, cannot create a rule using hepatitis metadata. But if that rule exist, and it has public access, that user could run the rule. 
-    To avoid that situation. the *sharing settings* for your rule needs to be configured.
+    In this situation a user from the malaria group, cannot create a rule using hepatitis metadata. But if that rule exists, and it has public access, that user could run the rule. 
+    To avoid that situation, the *sharing settings* for your rule needs to be configured.
 
 There are three access levels for a synchronization rule:
 
@@ -109,14 +109,14 @@ There are three access levels for a synchronization rule:
 
 And you can set the access level to:
 
-- Public access ( all users within the instance)
+- Public access (all users within the instance)
 - Individual users
 - Groups of users
-- ( External access appears only for compatibility reasons. It is disabled)
+- (External access appears only for compatibility reasons. It is disabled)
 
 For instance you can configure a single user that can edit a rule and at the same time a group which can view and run a rule but not edit it.
 
-with this combination of users and levels, different groups of users can view and execute only a subset of rules, avoiding different user groups to interfere in each others processes.
+with this combination of users and levels, different groups of users can view and execute only a subset of rules, avoiding different user groups to interfere in each others' processes.
 
 ![Synchronization%20Rules/Untitled%201.png](Synchronization%20Rules/Untitled%201.png)
 
@@ -129,6 +129,6 @@ MD Sync provides two different additional roles (Additional to those define alre
 - MetaData Sync executor: Users with this role can only execute sync rules. They cannot execute manual synchronizations or create new sync rules
 - MetaData Sync configurator: Users with this role can execute manual synchronizations, create and rune sync rules.
 
-## Extra: Setup the system to schedule mdsync rules
+## Extra: Setup the system to schedule MDSync rules
 
 TBD
