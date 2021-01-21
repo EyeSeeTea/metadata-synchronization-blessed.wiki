@@ -24,3 +24,8 @@ There are different situations where data needs to be shared between DHIS2 insta
 ### Managing data within the same DHIS2 instance
 
 MD Sync can change data type within the same DHIS2 instances. For example, of data from the same disease is being collected through a tracker program in one pilot district and aggregate in another one, MD sync can send tracker data to a DataSet.
+
+### Installing and configuring the malaria repository
+If using a separate DHIS2 instance to create a data repository, MD Sync and be used to load the all or selected meta-data from the routine HMIS DHIS2 instance to the repository; this includes (OrgUnits, Data Elements, Indicators, Category combinations, OptionSets, Users, etc.). Once the meta-data is loaded, the system can be used to import data and maintain both meta-data and data synchronized.
+
+Enter the details of the packages store, download and install packages and configure as needed. You can use the mapping feature to map the variables in the packages to your local equivalents along with the proper disaggregation.
