@@ -13,7 +13,8 @@ MetaData Sync is a DHIS2 application that has been conceived and designed to sim
 
 This tool will save you a lot of time and effort syncing data and metadata between diverse DHIS2 instances.
 
-![Intro/eng.png](Intro/eng.png)
+<img width="933" alt="eng" src="https://github.com/EyeSeeTea/metadata-synchronization-blessed/assets/108925044/27c2f8a3-1a19-4309-8dc8-5cc4a7d60e0e">
+
 
 *MD Sync* can synchronize:
 
