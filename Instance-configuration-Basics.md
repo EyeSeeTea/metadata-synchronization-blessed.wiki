@@ -44,7 +44,7 @@ There is another button: "metadata mapping". [Learn how to map the metadata of t
 
 > *Cross-origin resource sharing (CORS) is a mechanism that allows restricted resources (e.g. javascript files) on a web page to be requested from another domain outside the domain from which the first resource was served.*
 
-To configure the CORS whitelist, access to **DHIS2** **System Settings→ Access→CORS white list section**
+To configure the CORS whitelist, access to **DHIS2** **System Settings→ Access→CORS allow section**
 
 ![Instance%20configuration%20Basics/Untitled.png](Instance%20configuration%20Basics/Untitled.png)
 
