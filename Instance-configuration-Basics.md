@@ -40,7 +40,7 @@ There is another button: "metadata mapping". [Learn how to map the metadata of t
 
 # CORS
 
-[CORS whitelists](https://docs.dhis2.org/master/en/user/html/system_access_settings.html) needs to be configured on the **remote instance,** otherwise it is not possible to establish connection with it.
+CORS whitelists needs to be configured on the **remote instance,** otherwise it is not possible to establish connection with it.
 
 > *Cross-origin resource sharing (CORS) is a mechanism that allows restricted resources (e.g. javascript files) on a web page to be requested from another domain outside the domain from which the first resource was served.*
 
