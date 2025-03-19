@@ -46,7 +46,7 @@ There is another button: "metadata mapping". [Learn how to map the metadata of t
 
 To configure the CORS whitelist, access to **DHIS2** **System Settings→ Access→CORS allow section**
 
-![Instance%20configuration%20Basics/Untitled.png](Instance%20configuration%20Basics/Untitled.png)
+![grafik](https://github.com/user-attachments/assets/c8dbb0ec-fd5f-4f30-a99f-b8fcd433c0cb)
 
 You need to write each item on a new line. You can write IP address or hostname. Some examples:
 
@@ -59,7 +59,7 @@ http://dhis2.myserver1.com:8080
 
 When there the route has a path like *http://pro.myserver.com/pro/app*
 
-Then, the whitelist on the remote instance needs to include the full path in different lines:
+Then, the allow list on the remote instance needs to include the full path in different lines:
 
 ```bash
 http://pro.myserver.com
