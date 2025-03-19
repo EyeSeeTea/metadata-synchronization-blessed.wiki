@@ -1,6 +1,8 @@
 # Installation
 
-MD Sync can be installed on any existing DHIS2 instance in version 2.30 and beyond. It is installed using the built-in App Manager. The latest release of the application can be found here in zip format:
+MetaData Sync is installed using the built-in App Manager looking for the app "MetaData Synchronization". You can also download it from the [DHIS2 Hub App](https://apps.dhis2.org/app/fd5f3f76-e306-477e-bcb6-3a28cdc784dd). 
+
+Also, the latest release of the application can be found here in zip format:
 
  [https://github.com/EyeSeeTea/metadata-synchronization-blessed/releases](https://github.com/EyeSeeTea/metadata-synchronization-blessed/releases)
 
