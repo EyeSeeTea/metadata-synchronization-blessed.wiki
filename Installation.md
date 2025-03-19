@@ -13,7 +13,7 @@ Once the installation is finished you will be able to access MD Sync app from yo
 
 # Installing updates
 
-To install an update of the application, please visit the "App Management" app on your DHIS2 instance and upload the updated file from the releases page on GitHub.
+To install an update of the application, please visit the "App Management" app on your DHIS2 instance and click "update". Alternatively, you can upload the updated file from the releases page on GitHub.
 
 ![Installation/Untitled%202.png](Installation/Untitled%202.png)
 
