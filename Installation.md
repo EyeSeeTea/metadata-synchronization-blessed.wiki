@@ -1,18 +1,13 @@
 # Installation
 
-MetaData Sync is installed using the built-in App Manager looking for the app "MetaData Synchronization". You can also download it from the [DHIS2 Hub App](https://apps.dhis2.org/app/fd5f3f76-e306-477e-bcb6-3a28cdc784dd). 
+MetaData Sync is installed using the built-in App Manager looking for the app "MetaData Synchronization" and clicking on "install". You can also download it from the [DHIS2 Hub App](https://apps.dhis2.org/app/fd5f3f76-e306-477e-bcb6-3a28cdc784dd). 
 
-Also, the latest release of the application can be found here in zip format:
+![grafik](https://github.com/user-attachments/assets/96b65832-fe48-45dd-a824-e7241113a11c)
 
- [https://github.com/EyeSeeTea/metadata-synchronization-blessed/releases](https://github.com/EyeSeeTea/metadata-synchronization-blessed/releases)
 
-In that GitHub repository you will find all the releases of MD Sync, make sure you always grab the latest release. To download the zip file for a given version, just click on "metadata-synchronization.zip" under each "Assets" section.
+Also, the latest release of the application can be found in the [releases repository section](https://github.com/EyeSeeTea/metadata-synchronization-blessed/releases) in zip format. In that GitHub repository you will find all the releases of MetaData Sync.
 
-Once you have the zip file on your computer, please visit the "App Management" app on your DHIS2 instance and upload the file you just downloaded.
-
-![Installation/Untitled.png](Installation/Untitled.png)
-
-Once the upload finishes you will be able to access MD Sync app from your applications menu that you can find in the search bar.
+Once the installation is finished you will be able to access MD Sync app from your applications menu that you can find in the search bar.
 
 ![Installation/Untitled%201.png](Installation/Untitled%201.png)
 
