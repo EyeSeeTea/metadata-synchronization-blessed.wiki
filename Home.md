@@ -64,4 +64,4 @@ The source code is [available at GitHub](https://github.com/EyeSeeTea/metadata-s
 
 ## DHIS2 Requirements
 
-MetaData Synchronization is compatible with DHIS2 V2.30 to 2.38
+MetaData Synchronization is compatible with DHIS2 V2.30 to 2.41
