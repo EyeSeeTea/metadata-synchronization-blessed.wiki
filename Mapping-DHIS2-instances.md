@@ -107,7 +107,7 @@ Follow these steps to create an OU mapping:
 
 MD Sync can auto map metadata objects for you. Instead of letting you manually select the object at the destination instance, it automatically searches for the corresponding object. It does so by: 
 
-1.  Searching for metadata objects in the destination instance the have the same UIDs as those in the source instance.
+1.  Searching for metadata objects in the destination instance that have the same UIDs as those in the source instance.
 2. If there is no match, it searches for metadata objects with the same code
 3. if non of the previous steps returns a good candidate, it uses a "best effort" algorithm to look for metadata objects with similar names
 
