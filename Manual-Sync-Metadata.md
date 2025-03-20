@@ -44,8 +44,7 @@ The process involves:
 # Select metadata
 
 ![Manual%20Sync%20Metadata/Untitled.png](Manual%20Sync%20Metadata/Untitled.png)
-
-Metadata Synchronization main panel
+_Metadata Synchronization main panel_
 
 Within this panel you can browse through all the data objects that you have in your instance. As the list is long you can move through the different pages and select exactly what you want to sync. 
 ***
@@ -71,7 +70,7 @@ The Metadata sometimes has dependences (for instance one data element can be ass
 ***
 <img align="left" width="32" height="32" src="icons/warning.png">
 
-Note that the dependencies on the right pane will be included in the metadata to be sent and those on the left pane will be excluded.
+Note that the dependencies on the right panel will be included in the metadata to be sent and those on the left pane will be excluded.
 
 ***
 ![Manual%20Sync%20Metadata/sync_menu_1.2.png](Manual%20Sync%20Metadata/sync_menu_1.2.png)
