@@ -15,5 +15,6 @@
 * * [Events Synchronization](Events-Synchronization) 
 * * [Aggregated Data Synchronization](Aggregated-data-Synchronization) 
 * [Synchronization Rules](Synchronization-Rules)
+* [Aggregated DataExchange](Aggregated-Data-Exchange)
 * [History](History)
 
